@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Application Development</title>
-    <link rel="stylesheet" href="lesson6.css">
+    <link rel="stylesheet" href="lesson7.css">
 </head>
 <body>
     <header class="header">
-        <a href="index.html">IT WEBSITE</a>
+        <a href="index.html" class="header-logo">IT WEBSITE</a>
         <nav class="navigation">
             <ul>
                 <li><a href="#development">Services</a></li>
@@ -20,9 +20,16 @@
         </nav>
 
         <div class="header-contacts">
-            <a href="tel:+79000000000">+7 (900) 000-00-00</a>
-            <a href="tel:+79111111111">+7 (911) 111-11-11</a>
-            <a href="mailto:itcompany@mail.com">itcompany@mail.com</a>
+            <div class="header-phones">
+                <img src="images/header-phone.svg" alt="">
+                <a href="tel:+79000000000">+7 (900) 000-00-00</a>
+                <a href="tel:+79111111111">+7 (911) 111-11-11</a>
+            </div>
+
+            <a href="mailto:itcompany@mail.com" class="header-email">
+                <img src="images/header-email.svg" alt="">
+                itcompany@mail.com
+            </a>
         </div>
     </header>
 
@@ -44,6 +51,7 @@
                         <p>
                             <label for="intro-phone">Phone number</label><br>
                             <input type="tel" id="intro-phone" name="phone" placeholder="+7 (900) 000-00-00">
+                        </p>
 
                         <p>
                             <label for="intro-name">Your name</label><br>
@@ -98,42 +106,197 @@
         <hr>
 
         <section class="industries">
-            <h2>Development more than 100 projects in 15 industries</h2>
+            <h2>Developed more than <span class="accent">100</span> projects
+                in <span class="accent">15</span> industries</h2>
 
-            <ul class="industries-list">
-                <li class="industry">Social media</li>
-                <li class="industry">Fitness and sports</li>
-                <li class="industry">Bank</li>
-                <li class="industry">...</li>
-            </ul>
+                <ul class="industries-list">
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/social.svg" alt="" class="industry-icon">
+                        </span>
+                        Social media
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/fitness.svg" alt="" class="industry-icon">
+                        </span>
+                        Fitness and sport
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/bank.svg" alt="" class="industry-icon">
+                        </span>
+                        Bank
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/construction.svg" alt="" class="industry-icon">
+                        </span>
+                        Construction
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/games.svg" alt="" class="industry-icon">
+                        </span>
+                        Game projects
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/education.svg" alt="" class="industry-icon">
+                        </span>
+                        Education
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/transport.svg" alt="" class="industry-icon">
+                        </span>
+                        Auto, transport
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/medicine.svg" alt="" class="industry-icon">
+                        </span>
+                        Medicine, health
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/restaurants.svg" alt="" class="industry-icon">
+                        </span>
+                        Restaurants, food delivery
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/marketplaces.svg" alt="" class="industry-icon">
+                        </span>
+                        Marketplaces
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/ar.svg" alt="" class="industry-icon">
+                        </span>
+                        AR technology
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/tv.svg" alt="" class="industry-icon">
+                        </span>
+                        TV channels
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/startups.svg" alt="" class="industry-icon">
+                        </span>
+                        Startups
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/religion.svg" alt="" class="industry-icon">
+                        </span>
+                        Religion
+                    </li>
+
+                    <li class="industry">
+                        <span class="industry-circle">
+                            <img src="images/courses.svg" alt="" class="industry-icon">
+                        </span>
+                        Online courses
+                    </li>
+                </ul>
         </section>
 
         <hr>
 
         <section class="projects" id="projects">
             <h2>Projects we are proud of</h2>
-            <p>Our software development company is truly proud of the wonderful clients we have worked with.</p>
+
+            <p>
+                Our software development company is truly proud of the wonderful
+                clients we have worked with. We enjoy a long-term partnership.
+            </p>
 
             <nav class="projects-navigation">
                 <ul>
-                    <li><a href="#iteka">I-teka</a></li>
-                    <li><a href="#discussion">...</a></li>
+                    <li><a href="#iteka" class="project-active">I-teka</a></li>
+                    <li><a href="#discussion">Dauletten</a></li>
+                    <li><a href="#discussion">Guru Bosch</a></li>
+                    <li><a href="#discussion">Santo</a></li>
+                    <li><a href="#discussion">Home Credit Bank</a></li>
+                    <li><a href="#discussion">BI Partners</a></li>
+                    <li><a href="#discussion">Europharma</a></li>
                 </ul>
+
+                <a href="#discussion" class="projects-more">
+                    View 100 more projects
+                </a>
             </nav>
-            
+
             <article class="project" id="iteka">
                 <div class="project-description">
-                    <h2>I-teka</h2>
-                    <p>The application...</p>
+                    <h3>I-teka</h3>
 
-                    <p>Business analysis / iOS / Android development</p>
+                    <p>
+                        The application is designed to search for drugs by availability
+                        in pharmacies in cities. During quarantine, the application
+                        helped many people, which gives more value.
+                    </p>
+
+                    <p class="project-technologies">
+                        Business analysis <span class="accent">/</span>
+                        iOS <span class="accent">/</span>
+                        Android <span class="accent">/</span>
+                        QA <span class="accent">/</span>
+                        UI/UX Design
+                    </p>
+
+                    <ul class="project-categories">
+                        <li>
+                            <img src="images/location.svg" alt="">
+                            Kazakhstan
+                        </li>
+                        <li>
+                            <img src="images/project-medicine.svg" alt="">
+                            Medicine
+                        </li>
+                    </ul>
+
+                    <ul class="project-results">
+                        <li>
+                            <strong>400%</strong>
+                            <span>User Growth</span>
+                        </li>
+                        <li>
+                            <strong>+ 200 000</strong>
+                            <span>Active Users</span>
+                        </li>
+                    </ul>
 
                     <div class="project-links">
-                        <a href="https://www.apple.com/app-store/">App Store</a>
-                        <a href="https://play.google.com/store">Google Play</a>
+                        <a href="https://www.apple.com/app-store/">
+                            <img src="images/app-store.png" alt="Download on the App Store">
+                        </a>
+
+                        <a href="https://play.google.com/store">
+                            <img src="images/google-play.png" alt="Get it on Google Play">
+                        </a>
                     </div>
                 </div>
-                <img src="images/project.jpg" alt="I-teka mobile application" width="300">
+
+                <img src="images/iteka.png"
+                    alt="I-teka application on two smartphones"
+                    class="project-image">
             </article>
         </section>
 
@@ -141,19 +304,29 @@
 
         <section class="discussion" id="discussion">
             <div class="discussion-description">
-                <h2>Let's discuss Your project</h2>
-                <p>Lets figure...</p>
+                <h2>Let's discuss<br>Your project</h2>
+
+                <p>
+                    Let's figure out how to create an effective application,
+                    its cost and development time.
+                </p>
             </div>
 
             <form class="discussion-form">
                 <p>
-                    <label for="discussion-phone">Phone number</label><br>
-                    <input type="tel" id="discussion-phone" name="phone">
+                    <label for="discussion-phone">Best phone number</label>
+                    <input type="tel"
+                        id="discussion-phone"
+                        name="phone"
+                        placeholder="+7 (900) 000-00-00">
                 </p>
 
                 <p>
-                    <label for="discussion-name">Your name</label><br>
-                    <input type="text" id="discussion-name" name="name">
+                    <label for="discussion-name">Full name</label>
+                    <input type="text"
+                        id="discussion-name"
+                        name="name"
+                        placeholder="Your full name">
                 </p>
 
                 <button type="submit">Discuss the project</button>
@@ -166,13 +339,71 @@
             <h2>Application Development Stages</h2>
 
             <div class="stages-list">
-                <article class="stage">
-                    <h3>Analysis</h3>
-                    <p>We study business goals and application requirements.</p>
+                <article class="stage" data-number="1">
+                    <div class="stage-heading">
+                        <img src="images/stage-analysis.svg" alt="">
+                        <h3>Analysis</h3>
+                    </div>
+                    <p>
+                        We write technical specifications for development,
+                        taking into account the business processes and technologies
+                        of the customer and the needs of users.
+                    </p>
                 </article>
 
-                <article class="stage">
-                    <h3>...</h3>
+                <article class="stage" data-number="2">
+                    <div class="stage-heading">
+                        <img src="images/stage-design.svg" alt="">
+                        <h3>Design</h3>
+                    </div>
+                    <p>
+                        We adapt the customer's corporate identity to the platform
+                        guidelines. We draw convenient and understandable interfaces.
+                    </p>
+                </article>
+
+                <article class="stage" data-number="3">
+                    <div class="stage-heading">
+                        <img src="images/stage-development.svg" alt="">
+                        <h3>Development</h3>
+                    </div>
+                    <p>
+                        We create an extensible architecture, write clean and stable
+                        code. We integrate with customer technologies.
+                    </p>
+                </article>
+
+                <article class="stage" data-number="4">
+                    <div class="stage-heading">
+                        <img src="images/stage-testing.svg" alt="">
+                        <h3>Testing</h3>
+                    </div>
+                    <p>
+                        We carry out functional testing and do bug fixes.
+                        We adapt the application to different phone resolutions.
+                    </p>
+                </article>
+
+                <article class="stage" data-number="5">
+                    <div class="stage-heading">
+                        <img src="images/stage-launching.svg" alt="">
+                        <h3>Launching</h3>
+                    </div>
+                    <p>
+                        We design the application page and publish it
+                        in the App Store and Google Play stores.
+                    </p>
+                </article>
+
+                <article class="stage" data-number="6">
+                    <div class="stage-heading">
+                        <img src="images/stage-support.svg" alt="">
+                        <h3>Support</h3>
+                    </div>
+                    <p>
+                        We monitor the stability of the application, update it
+                        for new devices and versions of iOS and Android.
+                    </p>
                 </article>
             </div>
         </section>
@@ -181,63 +412,138 @@
 
         <section class="team" id="team">
             <div class="team-description">
-                <h2>Our Team</h2>
-                <p>We best team</p>
+                <h2>Our team</h2>
+
+                <p>
+                    Thousand is a full-cycle digital production company with its own
+                    product analytics, design, web and mobile development.
+                </p>
 
                 <ul class="team-statistics">
-                    <li>28 team members</li>
-                    <li>Over 100 projects</li>
-                    <li>7 years in IT</li>
+                    <li>
+                        <strong>28</strong>
+                        <span>team members</span>
+                    </li>
+                    <li>
+                        <strong>+100</strong>
+                        <span>projects</span>
+                    </li>
+                    <li>
+                        <strong>7 years</strong>
+                        <span>in IT sphere</span>
+                    </li>
                 </ul>
 
-                <p>Our team includes analysts, designers, developers and testers.</p>
+                <p>
+                    All the necessary specialists — from a designer to a tester —
+                    are on our staff. We hire the best specialists in the market.
+                    It's expensive but worth it.
+                </p>
             </div>
 
             <div class="team-media">
-                <img src="images/team.jpg" alt="Our development team" width="300">
+                <img src="images/team.png" alt="Our development team">
             </div>
         </section>
 
         <hr>
-
         <section class="book">
             <div class="book-description">
-                <h2>Get the book for free</h2>
+                <h2>Get the book for free by leaving your contacts</h2>
 
                 <form class="book-form">
                     <p>
-                        <label for="book-phone">Phone number</label><br>
-                        <input type="tel" id="book-phone" name="phone">
+                        <label for="book-phone">Phone number</label>
+                        <input type="tel"
+                            id="book-phone"
+                            name="phone"
+                            placeholder="+7 (900) 000-00-00">
                     </p>
 
                     <p>
-                        <label for="book-name">Your name</label><br>
-                        <input type="text" id="book-name" name="name">
+                        <label for="book-name">Your full name</label>
+                        <input type="text"
+                            id="book-name"
+                            name="name"
+                            placeholder="Your full name">
                     </p>
 
-                    <p>
-                        <label for="book-email">Email</label><br>
-                        <input type="email" id="book-email" name="email">
+                    <p class="book-email">
+                        <label for="book-email">Email</label>
+                        <input type="email"
+                            id="book-email"
+                            name="email"
+                            placeholder="mail@example.com">
                     </p>
 
-                    <button type="submit">Get the book</button>
+                    <button type="submit">Send me ebook to my mail</button>
                 </form>
             </div>
 
-        <div class="book-image">
-            <img src="images/book.jpg" alt="Book cover" width="200">
-        </div>
+            <div class="book-image">
+                <img src="images/book.png" alt="10 mobile application development mistakes">
+            </div>
         </section>
-
         <hr>
 
         <section class="faq" id="faq">
             <h2>FAQ</h2>
 
             <div class="faq-list">
-                <article class="faq-item">
-                    <h3>How much does application development cost?</h3>
-                </article>
+                <div class="faq-column">
+                    <details class="faq-item">
+                        <summary>What is the cost of a mobile application?</summary>
+                        <p>
+                            The cost depends on the application features,
+                            design and complexity. We estimate the price
+                            after discussing the project requirements.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            Do you provide a guarantee for the mobile application?
+                        </summary>
+                        <p>
+                            We provide warranty support after launch.
+                            Its terms and duration are specified in the contract.
+                        </p>
+                    </details>
+                </div>
+
+                <div class="faq-column">
+                    <details class="faq-item" open>
+                        <summary>How long will development take?</summary>
+
+                        <p>
+                            Development terms directly depend on the requirements
+                            for the mobile application, the characteristics of the
+                            company, as well as the wishes of the customer.
+                        </p>
+
+                        <p>
+                            Average development time from start to finished application:<br>
+                            Medium projects up to <strong>3 months</strong>.<br>
+                            Large projects about <strong>4–6 months</strong>.
+                        </p>
+
+                        <p>
+                            To get a more accurate estimate of the project completion
+                            time, it is necessary to determine the main task of the
+                            application, think over its logic and functionality.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            I will not tell my idea, do you guarantee confidentiality?
+                        </summary>
+                        <p>
+                            We can sign a non-disclosure agreement before discussing
+                            your idea and project details.
+                        </p>
+                    </details>
+                </div>
             </div>
         </section>
     </main>
