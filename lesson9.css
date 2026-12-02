@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 8px 12px;
+    color: #111;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+}
+
+.menu,
+.menu-children {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu-children {
+    display: none;
+    margin-left: 32px;
+}
+
+.menu-children.is-open {
+    display: block;
+}
+
+.menu-item {
+    margin: 0;
+}
+
+.menu-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    min-height: 50px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+}
+
+button.menu-row {
+    cursor: pointer;
+}
+
+button.menu-row:focus:not(:focus-visible) {
+    outline: none;
+}
+
+button.menu-row:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 2px;
+}
+
+.menu-arrow {
+    display: block;
+    width: 22px;
+    height: 22px;
+    flex: 0 0 22px;
+    background-image: url("images/chevron-down.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.menu-arrow.is-empty {
+    background-image: none;
+}
+
+.menu-arrow:not(.is-open) {
+    transform: rotate(-90deg);
+}
+
+.folder-icon {
+    display: block;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    background-image: url("images/folder.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.menu-title {
+    line-height: 1.3;
+}
